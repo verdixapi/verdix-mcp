@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![verdixapi/verdix-mcp MCP server](https://glama.ai/mcp/servers/verdixapi/verdix-mcp/badges/score.svg)](https://glama.ai/mcp/servers/verdixapi/verdix-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-verdixapi-verdix-mcp-1cad9372/badge.svg)](https://www.tensorblock.co/mcp/servers/github-verdixapi-verdix-mcp-1cad9372)
+
 An [MCP](https://modelcontextprotocol.io) server that lets your AI agent check an
 EVM address on **Base** before sending it funds or approving a contract. It calls
 [Verdix](https://api.verdixapi.com), which answers **safe**, **caution** or **danger**
